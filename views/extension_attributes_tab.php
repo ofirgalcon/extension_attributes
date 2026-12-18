@@ -1,5 +1,4 @@
-<h2><span data-i18n="extension_attributes.extension_attributes"></span></h2>
-
+<h2 data-i18n="extension_attributes.extension_attributes"></h2>
 <div id="extension_attributes-tab"></div>
 
 <div id="extension_attributes-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>

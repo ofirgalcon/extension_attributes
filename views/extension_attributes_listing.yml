@@ -1,4 +1,4 @@
-i18n_title: extension_attributes.extension_attributes
+i18n_title: extension_attributes.report
 not_null_column: extension_attributes.displayname
 table:
   - column: machine.computer_name
